@@ -1,0 +1,30 @@
+Our preferred way to view this project is in [Google CoLab](https://colab.research.google.com/drive/1j-JZw8k421Ih8ZrF1-aCJN1jUAbsrPTV?usp=sharing) as the visualizations will load properly in the notebook.
+
+# Requirements
+Create the **3 required API keys**:
+
+### `CENSUS_KEY`
+
+Create `CENSUS_KEY` API Key from the [Census website](https://api.census.gov/data/key_signup.html).
+
+### `SOCRATA_KEY_ID` and `SOCRATA_KEY_SECRET`
+
+You have to create an account on [data.lacity.org](https://data.lacity.org/login)
+
+After creating an account, on the upper-right hand corner select your name. In the dropdown menu select **Developer Settings**. You can create an API Key here. You will need a **Key ID** and **Secret**. Name them as the following:
+
+```
+SOCRATA_KEY_ID=your_key_here
+SOCRATA_KEY_SECRET=your_key_here
+```
+
+In CoLab Secrets, add your 3 keys and grant access:
+`CENSUS_KEY`
+`SOCRATA_KEY_ID`
+`SOCRATA_KEY_SECRET`
+---
+
+
+Additionally, any and all relevant files, visualizations, and code are in this [Drive folder](https://drive.google.com/drive/folders/1wrhKeCQ14yQJxeQmfbNqaCoi3jNGU0c7?usp=sharing).
+
+---
