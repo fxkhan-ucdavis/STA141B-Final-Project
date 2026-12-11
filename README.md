@@ -1,4 +1,4 @@
-Our preferred way to view this project is in [Google CoLab](https://colab.research.google.com/drive/1j-JZw8k421Ih8ZrF1-aCJN1jUAbsrPTV?usp=sharing) as the visualizations will load properly in the notebook.
+Our preferred way to view this project is in [Google CoLab](https://colab.research.google.com/drive/1n0LsDLfrvAc06xsL9BTFTOFbyJQlqR0t?usp=sharing) as the visualizations will load properly in the notebook.
 
 # Requirements
 Create the **3 required API keys**:
