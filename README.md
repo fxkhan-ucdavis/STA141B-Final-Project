@@ -28,4 +28,4 @@ In CoLab Secrets, add your 3 keys and grant access:
 Additionally, any and all relevant files, visualizations, and code are in this [Drive folder](https://drive.google.com/drive/folders/1wrhKeCQ14yQJxeQmfbNqaCoi3jNGU0c7?usp=sharing).
 
 ---
-# NOTE: Cells may take upwards of 5 minutes to finish running.
+# NOTE: Cells may take upwards of 5 minutes to finish running. If visualizations don't work, outputs are located in the [output folder in Google Drive](https://drive.google.com/drive/folders/1F_SttYfPca4KMLlrG4Ix0xsTDJSBrge6?usp=drive_link).
