@@ -1,6 +1,6 @@
 Our research paper is attached here: (https://docs.google.com/document/d/1LMWOlwWha7pAKtDKxu3R_rejanZlN7Z6mjD8qI84vOc/edit?usp=sharing) 
 
-Our preferred way to view this project is in [Google CoLab](https://colab.research.google.com/drive/1n0LsDLfrvAc06xsL9BTFTOFbyJQlqR0t?usp=sharing) as the visualizations will load properly in the notebook. Please follow the note at the top of the CoLab alongside this README.
+Our preferred way to view this project is in [Google CoLab](https://colab.research.google.com/drive/1n0LsDLfrvAc06xsL9BTFTOFbyJQlqR0t?usp=sharing) as the visualizations will load properly in the notebook. **Please follow the note at the top of the CoLab alongside this README.**
 
 # Requirements
 Create the **3 required API keys**:
