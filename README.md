@@ -24,6 +24,7 @@ In CoLab Secrets, add your 3 keys and grant access:
 `SOCRATA_KEY_SECRET`
 ---
 
+When running the CoLab file, please press 'yes' to all google drive access requests.  The CoLab will create a google drive folder with all of the visuals, data, etc.
 
 Additionally, any and all relevant files, visualizations, and code are in this [Drive folder](https://drive.google.com/drive/folders/1wrhKeCQ14yQJxeQmfbNqaCoi3jNGU0c7?usp=sharing).
 
